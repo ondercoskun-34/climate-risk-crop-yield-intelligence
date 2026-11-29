@@ -1,0 +1,17 @@
+pandas
+numpy>=2.0
+matplotlib
+seaborn
+geopandas
+rasterio
+SQLAlchemy
+psycopg2-binary
+scipy
+scikit-learn
+keras
+tensorflow
+openai
+requests
+pypdf
+chromadb
+jupyter
